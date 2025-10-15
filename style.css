@@ -1,0 +1,48 @@
+/* Bakgrundsbild för hela sidan */
+body {
+    background-image: url("img/showcase.jpg");
+    background-size: cover;
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    }
+    
+    /* Rubrik */
+    h1 {
+    font-family: 'Roboto Mono', monospace;
+    background-color: yellow;
+    color: blue;
+    text-align: center;
+    padding: 10px;
+    margin: 0;
+    }
+    
+    /* Varje artikelbox */
+    .artikel {
+    background-color:silver;
+    width: 80%;
+    max-width: 600px;
+    margin: 20px auto;
+    padding: 20px;
+    border: 1px solid #333;
+    text-align: center;
+    }
+    
+    .artikel img {
+    width: 100px;
+    }
+    
+    .artikel h2 {
+    text-transform: uppercase;
+    }
+    
+    /* Sidfot med bakgrundsbild (ej repeterad) */
+    .sidfot {
+    background-image: url("img/logo-html-css-js.png");
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: contain;
+    height: 150px;
+    margin-top: 30px;
+    }
+    
